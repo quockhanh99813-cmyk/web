@@ -1,0 +1,114 @@
+﻿[
+  {
+    "id": 1,
+    "brand": "Honda",
+    "tenXe": "SH Mode 125",
+    "loaiXe": "Xe Tay Ga",
+    "giaBan": 30800000,
+    "discountPrice": 29200000,
+    "dungTich": "125cc",
+    "tieuHao": "1.9L/100km",
+    "cc": 125,
+    "anh": "https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&q=80&w=900",
+    "gallery": [
+      "https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&q=80&w=900",
+      "https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&q=80&w=900",
+      "https://images.unsplash.com/photo-1511919884226-fd3cad34687c?auto=format&fit=crop&q=80&w=900"
+    ],
+    "badge": "Mới 2026",
+    "description": "Mẫu xe tay ga đô thị cao cấp với thiết kế thể thao, công nghệ tiết kiệm nhiên liệu và trải nghiệm lái mượt mà cho cả ngày dài trong thành phố.",
+    "features": [
+      "Khối động cơ 125cc tiết kiệm nhiên liệu",
+      "Lốp xe độ bám cao an toàn khi vào cua",
+      "Màn hình LCD rõ ràng, LED thông minh",
+      "Bảo hành 3 năm / 30.000 km"
+    ],
+    "warranty": "3 năm / 30.000 km",
+    "financing": "0% trong 6 tháng",
+    "colorOptions": ["Bạc", "Đen", "Xanh"]
+  },
+  {
+    "id": 2,
+    "brand": "Yamaha",
+    "tenXe": "NMAX Tech Hybrid",
+    "loaiXe": "Xe Tay Ga",
+    "giaBan": 69500000,
+    "discountPrice": 66800000,
+    "dungTich": "155cc",
+    "tieuHao": "2.3L/100km",
+    "cc": 155,
+    "anh": "https://images.unsplash.com/photo-1558981806-ec527fa84c39?auto=format&fit=crop&q=80&w=900",
+    "gallery": [
+      "https://images.unsplash.com/photo-1558981806-ec527fa84c39?auto=format&fit=crop&q=80&w=900",
+      "https://images.unsplash.com/photo-1523987355523-c7b5b0dd90a7?auto=format&fit=crop&q=80&w=900",
+      "https://images.unsplash.com/photo-1511919884226-fd3cad34687c?auto=format&fit=crop&q=80&w=900"
+    ],
+    "badge": "Best seller",
+    "description": "Xe thể thao cao cấp dành cho những chuyến dài, nhờ hệ thống treo mềm, công nghệ hybrid nhẹ nhàng và không gian lái rộng rãi.",
+    "features": [
+      "Mô-men xoắn mạnh mẽ trên mọi dải tốc độ",
+      "Khoang chứa đồ rộng, tiện ích cho gia đình",
+      "Hệ thống đèn LED Full-LED",
+      "Bảo hành 3 năm / 30.000 km"
+    ],
+    "warranty": "3 năm / 30.000 km",
+    "financing": "Trả góp 0% trong 12 tháng",
+    "colorOptions": ["Đen", "Xám", "Bạc"]
+  },
+  {
+    "id": 3,
+    "brand": "Suzuki",
+    "tenXe": "Satria 150",
+    "loaiXe": "Xe Số",
+    "giaBan": 53490000,
+    "discountPrice": 51900000,
+    "dungTich": "150cc",
+    "tieuHao": "2.1L/100km",
+    "cc": 150,
+    "anh": "https://images.unsplash.com/photo-1507035895480-2b3156c31fc8?auto=format&fit=crop&q=80&w=900",
+    "gallery": [
+      "https://images.unsplash.com/photo-1507035895480-2b3156c31fc8?auto=format&fit=crop&q=80&w=900",
+      "https://images.unsplash.com/photo-1485965120184-e220f721d03e?auto=format&fit=crop&q=80&w=900",
+      "https://images.unsplash.com/photo-1511919884226-fd3cad34687c?auto=format&fit=crop&q=80&w=900"
+    ],
+    "badge": "Hot deal",
+    "description": "Xe số bền bỉ, tối ưu hiệu suất và phù hợp cho cả học lái lẫn sử dụng hằng ngày, với phong cách thiết kế hiện đại.",
+    "features": [
+      "Khung xe chắc chắn, tiết kiệm nhiên liệu",
+      "Hệ thống phanh ổn định, an toàn đầu xe",
+      "Đèn LED tiết kiệm điện năng",
+      "Bảo hành 3 năm / 30.000 km"
+    ],
+    "warranty": "3 năm / 30.000 km",
+    "financing": "Trả góp linh hoạt 6-12 tháng",
+    "colorOptions": ["Đỏ", "Xám", "Trắng"]
+  },
+  {
+    "id": 4,
+    "brand": "Kawasaki",
+    "tenXe": "Z300 Sport",
+    "loaiXe": "Xe Thể Thao",
+    "giaBan": 112000000,
+    "discountPrice": 106000000,
+    "dungTich": "296cc",
+    "tieuHao": "3.2L/100km",
+    "cc": 296,
+    "anh": "https://images.unsplash.com/photo-1568772585407-9361f9bf3a87?auto=format&fit=crop&q=80&w=900",
+    "gallery": [
+      "https://images.unsplash.com/photo-1568772585407-9361f9bf3a87?auto=format&fit=crop&q=80&w=900",
+      "https://images.unsplash.com/photo-1511919884226-fd3cad34687c?auto=format&fit=crop&q=80&w=900",
+      "https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&q=80&w=900"
+    ],
+    "badge": "Performance",
+    "description": "Dòng thể thao đậm cá tính, đáp ứng mọi nhu cầu phượt và chinh phục đường dài với phong cách đầy tạo hình.",
+    "features": [
+      "Động cơ mạnh mẽ, tăng tốc nhanh",
+      "Giảm chấn tối ưu, thân xe thấp gọn",
+      "Phanh đĩa hiệu suất cao, kiểm soát tuyệt đối",
+      "Bảo hành 3 năm / 30.000 km"
+    ],
+    "warranty": "3 năm / 30.000 km",
+    "financing": "Thanh toán trả góp ưu đãi",
+    "colorOptions": ["Đen", "Xanh"]
+  }
+]
